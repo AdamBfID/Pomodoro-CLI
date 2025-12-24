@@ -15,7 +15,7 @@ def pomodoro_timer(work_minutes=25, break_minutes=5, cycles=4):
     
     for cycle in range(1, cycles + 1):
         # Work session
-        print(f"\n🍅 Pomodoro {cycle}/{cycles} - Work Time!")
+        print(f"\nPomodoro {cycle}/{cycles} - Work Time!")
         print(f"Focus for {work_minutes} minutes...\n")
         
         total_seconds = work_minutes * 60
@@ -25,11 +25,11 @@ def pomodoro_timer(work_minutes=25, break_minutes=5, cycles=4):
                 time.sleep(1)
                 pbar.update(1)
         
-        print("✅ Work session complete!\n")
+        print("✓ Work session complete!\n")
         
         # Break (skip after last cycle)
         if cycle < cycles:
-            print(f"☕ Break Time! Rest for {break_minutes} minutes...\n")
+            print(f"☺ Break Time! Rest for {break_minutes} minutes...\n")
             
             total_seconds = break_minutes * 60
             with tqdm(total=total_seconds, desc="Break", unit="s",
@@ -39,7 +39,7 @@ def pomodoro_timer(work_minutes=25, break_minutes=5, cycles=4):
                     time.sleep(1)
                     pbar.update(1)
             
-            print("🔔 Break over! Get ready for the next session.\n")
+            print("𐄂 Break over! Get ready for the next session.\n")
     
     print("🎉 All Pomodoro cycles complete! Great work!")
 
@@ -59,7 +59,7 @@ if __name__ == "__main__":
             cycles = int(sys.argv[3])
         
         print("=" * 50)
-        print("🍅 POMODORO TIMER")
+        print("POMODORO TIMER")
         print("=" * 50)
         print(f"Work: {work} min | Break: {break_time} min | Cycles: {cycles}")
         print("Press Ctrl+C to stop at any time")
